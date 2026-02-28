@@ -79,7 +79,7 @@ if uploaded_file is not None:
                 ax1.set_xlim(-wafer_radius*1.1, wafer_radius*1.1)
                 ax1.set_ylim(-wafer_radius*1.1, wafer_radius*1.1)
                 ax1.set_aspect('equal', adjustable='datalim')
-                ax1.set_title("📍 晶圓原始座標分佈 (Scatter Map)", fontsize=16, fontweight='bold')
+                ax1.set_title("📍 Raw Defect Coordinates (Scatter Map)", fontsize=16, fontweight='bold')
                 ax1.set_xlabel("X 座標")
                 ax1.set_ylabel("Y 座標")
                 ax1.grid(True, linestyle=':', alpha=0.6)
@@ -95,7 +95,7 @@ if uploaded_file is not None:
                 ax2.set_xlim(-wafer_radius*1.1, wafer_radius*1.1)
                 ax2.set_ylim(-wafer_radius*1.1, wafer_radius*1.1)
                 ax2.set_aspect('equal', adjustable='datalim')
-                ax2.set_title("🔥 缺陷異常熱區偵測 (Hotspot Density Map)", fontsize=16, fontweight='bold')
+                ax2.set_title("🔥 Spatial Defect Hotspots (Density Map)", fontsize=16, fontweight='bold')
                 ax2.set_xlabel("X 座標")
                 ax2.set_ylabel("Y 座標")
                 
@@ -124,3 +124,4 @@ if uploaded_file is not None:
 
     except Exception as e:
         st.error(f"發生錯誤: {e}")
+
